@@ -970,6 +970,27 @@
         "title": "第 226 話 蕾娜的成長",
         "title_ja": "第226話 レイナの成長",
         "epub_path": "text/part0021.html"
+      },
+      {
+        "file": "227.txt",
+        "number": 227,
+        "title": "第 227 話 與白的交易",
+        "title_ja": "第227話 シロウとの取引",
+        "epub_path": "text/part0022.html"
+      },
+      {
+        "file": "228.txt",
+        "number": 228,
+        "title": "第 228 話 Lion’s Tail 公司",
+        "title_ja": "第228話 リオンズテイル社",
+        "epub_path": "text/part0023.html"
+      },
+      {
+        "file": "229.txt",
+        "number": 229,
+        "title": "第 229 話 幻影都市",
+        "title_ja": "第229話 幻影都市",
+        "epub_path": "text/part0024.html"
       }
     ]
   }
