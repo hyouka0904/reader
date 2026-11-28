@@ -991,6 +991,34 @@
         "title": "第 229 話 幻影都市",
         "title_ja": "第229話 幻影都市",
         "epub_path": "text/part0024.html"
+      },
+      {
+        "file": "230.txt",
+        "number": 230,
+        "title": "第 230 話 怪獸",
+        "title_ja": "第230話 怪獣",
+        "epub_path": "text/part0025.html"
+      },
+      {
+        "file": "231.txt",
+        "number": 231,
+        "title": "第 231 話 殺人的理由",
+        "title_ja": "第231話 殺した理由",
+        "epub_path": "text/part0026.html"
+      }
+    ]
+  },
+  {
+    "folder": "rebuild_world_book/13",
+    "title": "重組世界｜書籍版 第 13 分卷",
+    "title_ja": "リビルドワールドVIII〈下〉 偽アキラ (電撃の新文芸)",
+    "chapters": [
+      {
+        "file": "232.txt",
+        "number": 232,
+        "title": "第 232 話 協助者們",
+        "title_ja": "第232話 協力者達",
+        "epub_path": "text/part0006.html"
       }
     ]
   }
