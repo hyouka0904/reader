@@ -949,6 +949,27 @@
         "title": "第 223 話 地下隧道",
         "title_ja": "第223話 地下トンネル",
         "epub_path": "text/part0018.html"
+      },
+      {
+        "file": "224.txt",
+        "number": 224,
+        "title": "第 224 話 暫緩",
+        "title_ja": "第224話 保留",
+        "epub_path": "text/part0019.html"
+      },
+      {
+        "file": "225.txt",
+        "number": 225,
+        "title": "第 225 話 第三深處",
+        "title_ja": "第225話 第３奥部",
+        "epub_path": "text/part0020.html"
+      },
+      {
+        "file": "226.txt",
+        "number": 226,
+        "title": "第 226 話 蕾娜的成長",
+        "title_ja": "第226話 レイナの成長",
+        "epub_path": "text/part0021.html"
       }
     ]
   }
