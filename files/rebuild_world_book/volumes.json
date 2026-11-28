@@ -1019,6 +1019,27 @@
         "title": "第 232 話 協助者們",
         "title_ja": "第232話 協力者達",
         "epub_path": "text/part0006.html"
+      },
+      {
+        "file": "233.txt",
+        "number": 233,
+        "title": "第 233 話 掌握情況",
+        "title_ja": "第233話 状況の把握",
+        "epub_path": "text/part0007.html"
+      },
+      {
+        "file": "234.txt",
+        "number": 234,
+        "title": "第 234 話 藏身處",
+        "title_ja": "第234話 潜伏場所",
+        "epub_path": "text/part0008.html"
+      },
+      {
+        "file": "235.txt",
+        "number": 235,
+        "title": "第 235 話 昂貴的屍體",
+        "title_ja": "第235話 高価な死体",
+        "epub_path": "text/part0009.html"
       }
     ]
   }
