@@ -1124,6 +1124,27 @@
         "title": "第 247 話 把能付的都付了",
         "title_ja": "第247話 払えるだけ払った",
         "epub_path": "text/part0021.html"
+      },
+      {
+        "file": "248.txt",
+        "number": 248,
+        "title": "第 248 話 奇怪的問題",
+        "title_ja": "第248話 奇妙な質問",
+        "epub_path": "text/part0022.html"
+      },
+      {
+        "file": "249.txt",
+        "number": 249,
+        "title": "第 249 話 舊領域接續者們",
+        "title_ja": "第249話 旧領域接続者達",
+        "epub_path": "text/part0023.html"
+      },
+      {
+        "file": "250.txt",
+        "number": 250,
+        "title": "第 250 話 須賀留的提議",
+        "title_ja": "第250話 スガドメの提案",
+        "epub_path": "text/part0024.html"
       }
     ]
   }
