@@ -1,8 +1,12 @@
 # 《重組世界 Rebuild World》翻譯任務入口
 
-翻譯任務以 [TRANSLATION_TASK.md](TRANSLATION_TASK.md) 為準。收到下方指令或要求繼續翻譯時，立即依進度執行。
+收到續譯 Goal 或「往下繼續」時，第一個工作指令讀取當批續作點，然後直接執行 [續作](TRANSLATION_TASK.md#續作) 的待辦。
 
-> 依照 TRANSLATION_TASK.md 從進度紀錄接續，完成下一批三話，以本批交付與驗收結果判定 Goal 是否完成。
+```sh
+awk '/^## 續作點$/{active=1; next} active && /^## /{exit} active && NF{print; found=1} END{if (!found) exit 1}' files/rebuild_world_translation/進度.md
+```
+
+進度追問簡短回報後接著做。環境啟動時等待就緒，有進行中的任務就續作。沒有任務時，環境通知毋須回應。
 
 ## Git Commit Guidelines
 
