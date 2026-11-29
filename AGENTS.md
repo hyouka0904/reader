@@ -1,6 +1,6 @@
 # 《重組世界 Rebuild World》翻譯任務入口
 
-翻譯任務以 [TRANSLATION_TASK.md](TRANSLATION_TASK.md) 為準。收到下方指令或要求繼續翻譯時，立即依進度執行。
+翻譯任務以 [TRANSLATION_TASK.md](TRANSLATION_TASK.md) 為準。收到下方指令、明確要求續譯，或仍在進行中的翻譯 Goal 自動續跑時，直接執行進度檔首的下一步。只有環境通知且沒有進行中的翻譯 Goal 時，結束此輪。
 
 > 依照 TRANSLATION_TASK.md 從進度紀錄接續，完成下一批三話，以本批交付與驗收結果判定 Goal 是否完成。
 
