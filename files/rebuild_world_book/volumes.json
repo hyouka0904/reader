@@ -1166,6 +1166,27 @@
         "title": "第 253 話 追加支援",
         "title_ja": "第253話 追加の支援",
         "epub_path": "text/part0027.html"
+      },
+      {
+        "file": "254.txt",
+        "number": 254,
+        "title": "第 254 話 第三深處的激戰",
+        "title_ja": "第254話 第３奥部の激戦",
+        "epub_path": "text/part0028.html"
+      },
+      {
+        "file": "255.txt",
+        "number": 255,
+        "title": "第 255 話 打倒怪獸的方法",
+        "title_ja": "第255話 怪獣の撃破方法",
+        "epub_path": "text/part0029.html"
+      },
+      {
+        "file": "256.txt",
+        "number": 256,
+        "title": "第 256 話 今天真走運",
+        "title_ja": "第256話 今日はついてる",
+        "epub_path": "text/part0030.html"
       }
     ]
   }
