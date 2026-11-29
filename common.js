@@ -1,67 +1,9 @@
-// ==========================================================
-// common.js — 三個頁面共用的小工具
-// 用 GitHub Contents API 直接讀取 repo 裡 files/ 底下的內容，
-// 不需要另外產生任何 manifest 檔案。
-// ==========================================================
-
-/**
- * 從目前網址推斷 GitHub 帳號與 repo 名稱。
- * 標準的 GitHub Pages 專案網址長這樣：
- *   https://<owner>.github.io/<repo>/...
- */
-function getOwnerRepo() {
-  const owner = location.hostname.split(".")[0];
-  const firstSegment = location.pathname.split("/").filter(Boolean)[0];
-  const repo = firstSegment || owner + ".github.io";
-  return { owner, repo };
-}
-
-function apiContentsUrl(path) {
-  const { owner, repo } = getOwnerRepo();
-  return `https://api.github.com/repos/${owner}/${repo}/contents/${path}`;
-}
-
-/** 呼叫 GitHub API，取得某個路徑底下的項目清單（資料夾＋檔案）。 */
-async function fetchDirListing(path) {
-  const res = await fetch(apiContentsUrl(path), {
-    headers: { Accept: "application/vnd.github+json" },
-  });
-  if (!res.ok) {
-    if (res.status === 403) {
-      throw new Error("GitHub API 請求次數暫時用完了，等一下再試一次。");
-    }
-    if (res.status === 404) {
-      throw new Error(`找不到路徑：${path}`);
-    }
-    throw new Error(`讀取失敗（HTTP ${res.status}）`);
-  }
-  return res.json();
-}
+// 閱讀器共用工具。書籍版與網路版皆使用站點內的章節索引。
 
 /** 抓檔名開頭的數字，例如 "001_第1话xxx.txt" → 1，沒有編號回傳 null。 */
 function leadingNumber(name) {
   const m = name.match(/^0*(\d+)/);
   return m ? parseInt(m[1], 10) : null;
-}
-
-/** 排序：有編號的依數字排序在前，沒編號的依檔名排在後。 */
-function sortChapterFiles(items) {
-  const files = items.filter(
-    (it) => it.type === "file" && it.name.toLowerCase().endsWith(".txt")
-  );
-  files.sort((a, b) => {
-    const na = leadingNumber(a.name);
-    const nb = leadingNumber(b.name);
-    if (na !== null && nb !== null) return na - nb;
-    if (na !== null) return -1;
-    if (nb !== null) return 1;
-    return a.name.localeCompare(b.name);
-  });
-  return files.map((f) => ({
-    name: f.name,
-    download_url: f.download_url,
-    title: titleFromFilename(f.name),
-  }));
 }
 
 /** 把檔名去掉副檔名跟開頭的編號前綴，當作顯示用標題。 */
@@ -83,11 +25,11 @@ function escapeHtml(str) {
 
 /**
  * 把某個資料夾排序好的章節清單存進 sessionStorage，
- * 讓 reader.html 可以直接拿來用，不用再打一次 API。
+ * 讓 reader.html 可以直接拿來用，不用再讀一次索引。
  */
 function cacheChapterList(folder, chapters) {
   try {
-    sessionStorage.setItem(`chapters:${folder}`, JSON.stringify(chapters));
+    sessionStorage.setItem(`local-chapters:${folder}`, JSON.stringify(chapters));
   } catch (e) {
     // sessionStorage 不可用就算了，不影響主要功能
   }
@@ -95,7 +37,7 @@ function cacheChapterList(folder, chapters) {
 
 function getCachedChapterList(folder) {
   try {
-    const raw = sessionStorage.getItem(`chapters:${folder}`);
+    const raw = sessionStorage.getItem(`local-chapters:${folder}`);
     return raw ? JSON.parse(raw) : null;
   } catch (e) {
     return null;
@@ -116,7 +58,15 @@ function isBookVolume(folder) {
 
 async function loadChapters(folder) {
   if (!isBookVolume(folder)) {
-    return sortChapterFiles(await fetchDirListing(`files/${folder}`));
+    if (folder !== "rebuild_world") throw new Error("找不到這個書庫。");
+    const response = await fetch("files/rebuild_world/chapters.json", { cache: "no-cache" });
+    if (!response.ok) throw new Error("網路版目錄載入失敗。");
+    const files = await response.json();
+    return files.map((name) => ({
+      name,
+      title: titleFromFilename(name),
+      download_url: `files/rebuild_world/${encodeURIComponent(name)}`,
+    }));
   }
 
   const volumes = await fetchBookVolumes();

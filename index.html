@@ -63,12 +63,6 @@
   async function init() {
     const menu = document.getElementById("menu");
 
-    const results = await Promise.allSettled([
-      fetchBookVolumes(),
-      fetchDirListing("files"),
-    ]);
-    menu.replaceChildren();
-
     function addEntry(folder, label) {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -80,25 +74,17 @@
       menu.appendChild(btn);
     }
 
-    const [books, web] = results;
-    if (books.status === "fulfilled") {
-      for (const volume of books.value) {
+    const status = document.getElementById("status");
+    try {
+      const volumes = await fetchBookVolumes();
+      for (const volume of volumes) {
         if (!volume.displayWith && volume.chapters.length) addEntry(volume.folder, volume.title);
       }
+      status.remove();
+    } catch (err) {
+      status.textContent = err.message;
     }
-    if (web.status === "fulfilled") {
-      for (const folder of web.value.filter((item) =>
-        item.type === "dir" && item.name !== "rebuild_world_book"
-      )) {
-        const label = folder.name === "rebuild_world" ? "重組世界｜網路版" : folder.name;
-        addEntry(folder.name, label);
-      }
-    } else {
-      const status = document.createElement("p");
-      status.id = "status";
-      status.textContent = web.reason.message;
-      menu.appendChild(status);
-    }
+    addEntry("rebuild_world", "重組世界｜網路版");
   }
 
   init();
