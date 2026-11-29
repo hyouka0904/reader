@@ -1103,6 +1103,27 @@
         "title": "第 244 話 談判開始",
         "title_ja": "第244話 交渉開始",
         "epub_path": "text/part0018.html"
+      },
+      {
+        "file": "245.txt",
+        "number": 245,
+        "title": "第 245 話 賭上性命",
+        "title_ja": "第245話 命懸け",
+        "epub_path": "text/part0019.html"
+      },
+      {
+        "file": "246.txt",
+        "number": 246,
+        "title": "第 246 話 獵人的活法",
+        "title_ja": "第246話 ハンターとしての生き方",
+        "epub_path": "text/part0020.html"
+      },
+      {
+        "file": "247.txt",
+        "number": 247,
+        "title": "第 247 話 把能付的都付了",
+        "title_ja": "第247話 払えるだけ払った",
+        "epub_path": "text/part0021.html"
       }
     ]
   }
