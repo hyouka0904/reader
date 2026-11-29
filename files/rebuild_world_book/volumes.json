@@ -1082,6 +1082,27 @@
         "title": "第 241 話 哈露卡",
         "title_ja": "第241話 ハルカ",
         "epub_path": "text/part0015.html"
+      },
+      {
+        "file": "242.txt",
+        "number": 242,
+        "title": "第 242 話 支援品質的差距",
+        "title_ja": "第242話 サポートの質の差",
+        "epub_path": "text/part0016.html"
+      },
+      {
+        "file": "243.txt",
+        "number": 243,
+        "title": "第 243 話 意外的援軍",
+        "title_ja": "第243話 意外な増援",
+        "epub_path": "text/part0017.html"
+      },
+      {
+        "file": "244.txt",
+        "number": 244,
+        "title": "第 244 話 談判開始",
+        "title_ja": "第244話 交渉開始",
+        "epub_path": "text/part0018.html"
       }
     ]
   }
