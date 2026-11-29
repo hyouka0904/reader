@@ -3,7 +3,7 @@
 收到續譯 Goal 或「往下繼續」時，第一個工作指令讀取當批續作點，然後直接執行 [續作](TRANSLATION_TASK.md#續作) 的待辦。
 
 ```sh
-awk '/^## 續作點$/{active=1; next} active && /^## /{exit} active && NF{print; found=1} END{if (!found) exit 1}' temp/rebuild-world-book/進度.md
+awk '/^## 續作點$/{active=1; next} active && /^## /{exit} active && NF{print; found=1} END{if (!found) exit 1}' files/rebuild_world_translation/進度.md
 ```
 
 進度追問簡短回報後接著做。環境啟動時等待就緒，有進行中的任務就續作。沒有任務時，環境通知毋須回應。
