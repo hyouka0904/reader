@@ -1145,6 +1145,27 @@
         "title": "第 250 話 須賀留的提議",
         "title_ja": "第250話 スガドメの提案",
         "epub_path": "text/part0024.html"
+      },
+      {
+        "file": "251.txt",
+        "number": 251,
+        "title": "第 251 話 懸賞金五千億歐拉姆",
+        "title_ja": "第251話 ５０００億オーラムの賞金首",
+        "epub_path": "text/part0025.html"
+      },
+      {
+        "file": "252.txt",
+        "number": 252,
+        "title": "第 252 話 多拉斯的覺悟",
+        "title_ja": "第252話 ドーラスの覚悟",
+        "epub_path": "text/part0026.html"
+      },
+      {
+        "file": "253.txt",
+        "number": 253,
+        "title": "第 253 話 追加支援",
+        "title_ja": "第253話 追加の支援",
+        "epub_path": "text/part0027.html"
       }
     ]
   }
