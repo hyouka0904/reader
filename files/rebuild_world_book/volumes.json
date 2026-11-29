@@ -1187,6 +1187,20 @@
         "title": "第 256 話 今天真走運",
         "title_ja": "第256話 今日はついてる",
         "epub_path": "text/part0030.html"
+      },
+      {
+        "file": "257.txt",
+        "number": 257,
+        "title": "第 257 話 扭曲的情感",
+        "title_ja": "第257話 歪んだ想い",
+        "epub_path": "text/part0031.html"
+      },
+      {
+        "file": "258.txt",
+        "number": 258,
+        "title": "第 258 話 騷動仍在繼續",
+        "title_ja": "第258話 騒ぎは続く",
+        "epub_path": "text/part0032.html"
       }
     ]
   }
