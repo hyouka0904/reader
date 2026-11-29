@@ -1040,6 +1040,27 @@
         "title": "第 235 話 昂貴的屍體",
         "title_ja": "第235話 高価な死体",
         "epub_path": "text/part0009.html"
+      },
+      {
+        "file": "236.txt",
+        "number": 236,
+        "title": "第 236 話 謝麗爾的不安",
+        "title_ja": "第236話 シェリルの不安",
+        "epub_path": "text/part0010.html"
+      },
+      {
+        "file": "237.txt",
+        "number": 237,
+        "title": "第 237 話 稻部的支援",
+        "title_ja": "第237話 イナベからの支援",
+        "epub_path": "text/part0011.html"
+      },
+      {
+        "file": "238.txt",
+        "number": 238,
+        "title": "第 238 話 護衛的實力",
+        "title_ja": "第238話 護衛の実力",
+        "epub_path": "text/part0012.html"
       }
     ]
   }
